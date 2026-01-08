@@ -1,0 +1,4 @@
+com\weather\gui\WeatherController.class
+com\weather\WeatherApp.class
+com\weather\service\WeatherService.class
+com\weather\History\WeatherHistory.class

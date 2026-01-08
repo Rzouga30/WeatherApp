@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="10.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.weather.gui.WeatherController" fx:id="mainVBox">
+
+    <!-- Title -->
+    <Label style="-fx-font-size: 24px; -fx-font-weight: bold; color: #eeeeeeff;" text="Weather Information App" />
+
+    <!-- Input Section -->
+    <TextField fx:id="cityInput" promptText="Enter City" style="-fx-font-size: 16px;" />
+    <TextField fx:id="countryInput" promptText="Enter Country" style="-fx-font-size: 16px;" />
+    <Button onAction="#searchWeather" style="-fx-font-size: 16px;" text="Search" />
+
+    <!-- Weather Data Section -->
+    <Label fx:id="locationLabel" style="-fx-font-size: 20px; color: #ffffff;" />
+    <Label fx:id="tempLabel" style="-fx-font-size: 40px; color: #ffffff;" />
+    <Label fx:id="conditionLabel" style="-fx-font-size: 18px; color: #ffffff;" /> <ImageView fx:id="WeatherIconView" />
+    <Label fx:id="windLabel" style="-fx-font-size: 16px; color: #ffffff;" />
+    <Label fx:id="humidityLabel" style="-fx-font-size: 16px; color: #ffffff;" />
+
+    <!-- Weather Icon -->
+    <ImageView fx:id="weatherIcon" fitHeight="50" fitWidth="50" />
+
+    <!-- Unit Conversion Section -->
+    <HBox alignment="CENTER" spacing="10">
+        <RadioButton fx:id="celsiusButton" onAction="#convertUnits" selected="true" text="°C" style="-fx-font-size: 16px; color: #ffffff;" />
+        <RadioButton fx:id="fahrenheitButton" onAction="#convertUnits" text="°F" style="-fx-font-size: 16px; color: #ffffff;" />
+    </HBox>
+
+    <HBox alignment="CENTER" spacing="10">
+        <RadioButton fx:id="kmhButton" onAction="#convertUnits" selected="true" text="km/h" style="-fx-font-size: 16px; color: #ffffff;" />
+        <RadioButton fx:id="msButton" onAction="#convertUnits" text="m/s" style="-fx-font-size: 16px; color: #ffffff;" />
+    </HBox>
+
+    <!-- Forecast Section -->
+    <Label style="-fx-font-size: 18px;" text="Short-Term Forecast" />
+    <Label fx:id="forecastLabel" style="-fx-font-size: 16px; color: #ffffff;" wrapText="true" />
+
+    <!-- Error/Info Messages -->
+    <Label fx:id="errorLabel" style="-fx-font-size: 16px; -fx-text-fill: red; color: #ffffff;" />
+
+    <!-- History Section -->
+    <Label style="-fx-font-size: 18px;" text="Recent Searches" />
+    <ListView fx:id="historyList" />
+
+</VBox>
