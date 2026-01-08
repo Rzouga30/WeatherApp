@@ -9,7 +9,7 @@ import java.net.http.HttpClient;
 
 public class WeatherService {
 
-    private static final String API_KEY = "0f380efac22585cf02e973fa0659c9d1"; // Replace with your actual API key
+    private static final String API_KEY = ""; // Replace with your actual API key
     private static final String BASE_URL = "http://api.weatherstack.com/forecast?access_key=";
 
     // Fetch weather data for a specific city
